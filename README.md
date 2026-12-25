@@ -3,7 +3,7 @@
 <!-- registry:begin (Physical AI Model Taxonomy & Registry v1.3, 13.5) -->
 | Registry field | Value |
 | --- | --- |
-| Primary function | `perception.semantic_segmentation` |
+| Primary function | `perception.segmentation` |
 | Learning paradigm (method) | semi_supervised |
 | weights_origin | workshop (trained here) |
 | evidence_level | smoke |
